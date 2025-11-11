@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">      
+    <title>اعمالي</title>
+    <link rel="icon" type="image" href="tharwat.JPG">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <header>
+        <nav>
+            <ol>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="index3.html">About Me</a>
+            </li>
+            <li>
+                <a href="index2.html">Contact Me</a>
+            </li>
+            <li>
+                <a href="index1.html">My projects</a>
+            </li>
+            <li><button id="login-btn">Your profile</button>
+            </li>
+            </ol>
+        </nav>
+        <input type="search" placeholder="search">
+    </header>
+<section class="worck">
+ <div class="big-worck">
+  <div class="w1">
+    <img width="400" height="400" src="cccc.jpg" alt="">
+    <h1>تصوير</h1>
+  </div>
+  <div class="w2">
+    <img width="400" height="400" src="iii.jpg" alt="">
+    <h1>تصوير</h1>
+  </div>
+  <div class="w3">
+    <img width="400" height="400" src="jjj.jpg" alt="">
+    <h1>تصوير</h1>
+  </div>
+  <div class="w4">
+    <img width="400" height="400" src="kkkk.jpg" alt="">
+    <h1>تصوير</h1>
+  </div>
+  <div class="w5">
+    <img width="400" height="400" src="nnn.jpg" alt="">
+    <h1>تصوير</h1>
+  </div>
+  <div class="w6">
+    <img width="400" height="400" src="bbb.jpg" alt="">
+    <h1>css برمجة</h1>
+  </div>
+  <div class="w7">
+    <video controls width="400" height="400" src="viudo.mp4"></video>
+    <h1>تصوير</h1>
+  </div>
+ </div>
+</section>
+    <style>
+      .worck{
+        padding: 20px;
+        background-color: #0d1117;
+        text-align: center;
+        color: aqua;
+        max-width: auto;
+        min-width: auto;
+        max-height: auto;
+        min-height: auto;
+      }
+      .big-worck{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px 100px;
+        justify-content: center;        
+        padding: 20px; 
+        max-width: auto;
+        min-width: auto;
+        max-height: auto;
+        min-height: auto;        
+      }
+      .w1{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 1px #1f2937;
+      }
+      .w2{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 1px #1f2937;
+      }
+      .w3{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 1px #1f2937;
+      }
+      .w4{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 1px #1f2937;
+      }
+       .w5{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 1px #1f2937;
+      }
+      .w6{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 5px #1f2937;
+      } 
+      .w7{
+        background-color: #161b22;
+        border-radius: 40px;
+        box-shadow: 5px 5px 5px 5px #1f2937;
+      }              
+    </style>
+        <footer><p>tharwat elsayd</p></footer>  
+        <section id="login-section">
+        <form action="signin.php">
+            <h2>تسجيل الدخول</h2>
+            <label for="usare name"></label>
+            <input required maxlength="10" type="text" placeholder="usare name" name="signin">
+            <label for="password"></label>
+            <input required minlength="8" type="password" placeholder="password" name="signin">
+            <input type="submit" value="sign in">
+            <span id="close-login" class="close-login"></span>
+        </form>
+  <script>
+  const loginBtn = document.getElementById("login-btn");
+  const loginSection = document.getElementById("login-section");
+  const closeLogin = document.getElementById("close-login");
+
+  loginBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    loginSection.style.display = "flex";
+  });
+
+  closeLogin.addEventListener("click", () => {
+    loginSection.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === loginSection) {
+      loginSection.style.display = "none";
+    }
+  });
+</script>
+</body>
+</html>

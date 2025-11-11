@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <title>tharwat elsayed</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="descripion" content="موقع شخصي تعريفي ">
+   <meta name="keywords" content="ثروت السيد , tharwat elsayed , كلية الاعلام و كلية الاعلام وتكنولوجيا الاتصال , جامعة قنا , قسم الاعلام الالكتروني ,">
+   <meta name="author" content="ثروت السيد ">
+   <link rel="icon" type="image/png" href="tharwat.JPG">
+</head>
+<body> 
+       <header>
+        <nav>
+            <ol>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="index3.html">About Me</a>
+            </li>
+            <li>
+                <a href="index2.html">Contact Me</a>
+            </li>
+            <li>
+                <a href="index1.html">My projects</a>
+            </li>
+            <li><button id="login-btn">Your profile</button>
+            </li>
+            </ol>
+        </nav>
+        <input type="search" placeholder="search">
+    </header>
+
+    <section>
+        <h1>موقعي الخاص</h1>
+       <img src="tharwat.JPG" alt="">
+    </section>
+    <section>
+        <h1>مهارتي الشخصية</h1>
+        <div>
+           <samp>Front-End Development</samp>
+           <br>
+           <samp>Digital Marketing Specialist</samp>
+           <br>
+           <samp>Videographer</samp>
+        </div>        
+    </section>
+    <section>
+        <h1>منصاتي الشخصية</h1>
+        <a href="https://www.facebook.com/share/17HHVgKiz6/"> <img width="30" height="30" src="icon.jpeg" alt=""></a>
+        <a href="https://www.instagram.com/tharwat_elsayed1?igsh=a2xzc21qc3dyYmhm"> <img width="30" height="30"  src="icon2.jpeg" alt=""></a>
+    </section>
+    <section id="login-section">
+        <form action="signin.php">
+            <h2>تسجيل الدخول</h2>
+            <label for="usare name"></label>
+            <input required maxlength="10" type="text" placeholder="usare name" name="signin">
+            <label for="password"></label>
+            <input required minlength="8" type="password" placeholder="password" name="signin">
+            <input type="submit" value="sign in">
+            <span id="close-login" class="close-login"></span>
+        </form>
+    </section>
+    <section>
+        <footer><p>tharwat elsayd</p></footer>
+    </section>
+    <script>
+  const loginBtn = document.getElementById("login-btn");
+  const loginSection = document.getElementById("login-section");
+  const closeLogin = document.getElementById("close-login");
+
+  loginBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    loginSection.style.display = "flex";
+  });
+
+  closeLogin.addEventListener("click", () => {
+    loginSection.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === loginSection) {
+      loginSection.style.display = "none";
+    }
+  });
+</script>
+</body>
+</html>

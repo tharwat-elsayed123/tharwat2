@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+    <title>من انا</title>
+    <link rel="icon" type="image" href="tharwat.JPG">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <header>
+        <nav>
+            <ol>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="index3.html">About Me</a>
+            </li>
+            <li>
+                <a href="index2.html">Contact Me</a>
+            </li>
+            <li>
+                <a href="index1.html">My projects</a>
+            </li>
+            <li><button id="login-btn">Your profile</button>
+            </li>
+            </ol>
+        </nav>
+        <input type="search" placeholder="search">
+    </header>
+        <section id="login-section">
+        <form action="signin.php">
+            <h2>تسجيل الدخول</h2>
+            <label for="usare name"></label>
+            <input required maxlength="10" type="text" placeholder="usare name" name="signin">
+            <label for="password"></label>
+            <input required minlength="8" type="password" placeholder="password" name="signin">
+            <input type="submit" value="sign in">
+            <span id="close-login" class="close-login"></span>
+        </form>
+    </section>
+    <div>
+<section>                      
+            انا ثروت السيد طالب بكلية الاعلام وتكنولوجيا الاتصال بجامعة قنا 
+            عمري مكنت احلم اني هدخل كلية الاعلام 
+            لية بقا عمريمكنت احلم اني هدخلية الاعلام لان بختصار انا عمري مكان 
+            ليا هدف معين عايز اوصلة اوحلم ان انا اكون مثلا طالب في الكلية الفلانية
+            في تالتة ثانوي كنت عايز اجيب مجموع كبير وخلاص علشان افرح اهلي بس
+            مش اكتر وجبت مجموع كويس اوي بس برضو لغاية اللحظة دس مكنتش اعرف انا عايز ادخل اى
+            وجالي اعلام في التنسيق بس انامبحبش المجال الاعلامي اصلا ف دخلت قسم الاعلام الالكتروني علشان عرفت انهم
+            بيتعلمو فية برمجة و مختلف يعني وحاليا شغال على نفسي في المجال دة
+</section>
+  </div> 
+<style>
+    div{
+    background-color: #1e293b;
+    color: #ffffff;
+    box-shadow: 10px 10px 10px 2px rgb(177, 177, 199);    
+    border: 3px solid #00bcd4;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    direction: rtl;
+    border-radius: 40px;
+  }
+</style>
+<br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <footer><p>tharwat elsayd</p></footer>
+      <script>
+  const loginBtn = document.getElementById("login-btn");
+  const loginSection = document.getElementById("login-section");
+  const closeLogin = document.getElementById("close-login");
+
+  loginBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    loginSection.style.display = "flex";
+  });
+
+  closeLogin.addEventListener("click", () => {
+    loginSection.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === loginSection) {
+      loginSection.style.display = "none";
+    }
+  });
+</script>
+</body>
+</html>
